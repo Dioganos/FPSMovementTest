@@ -2957,11 +2957,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ff128552d0a23ac4ab42ecdf90fa8944, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  weaponHolder: {fileID: 170140715}
   startingWeapons:
   - {fileID: 3783292163431097497, guid: 7a6485631adc45c4e852d489aa0b461c, type: 3}
   - {fileID: 3783292163431097497, guid: 07f824b51abebf842953264a628941c4, type: 3}
   selectedWeapon: 0
-  weaponHolder: {fileID: 170140715}
 --- !u!1 &1499141838
 GameObject:
   m_ObjectHideFlags: 0
@@ -3066,51 +3066,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1670158472}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1505968615
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1505968617}
-  - component: {fileID: 1505968616}
-  m_Layer: 0
-  m_Name: ObjectPooler
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1505968616
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1505968615}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a895fd0cebba17b41ad7559d898cee72, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  gameObjects: []
---- !u!4 &1505968617
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1505968615}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -13.190457, y: 3.207242, z: 23.789413}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1572598725
 GameObject:
@@ -3778,4 +3733,3 @@ SceneRoots:
   - {fileID: 990437380}
   - {fileID: 718215018}
   - {fileID: 1670158472}
-  - {fileID: 1505968617}

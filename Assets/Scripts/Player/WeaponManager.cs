@@ -1,16 +1,25 @@
-using System;
 using System.Collections.Generic;
 using UnityEngine;
 
 public class WeaponManager : MonoBehaviour
 {
-    public List<Weapons> weapons;
-    public List<GameObject> weaponMeshs;
-    public int selectedWeapon = 0;
     Energy energy;
+    [SerializeField] Transform weaponHolder;
+    List<Weapons> weapons = new List<Weapons>();
+    public List<GameObject> startingWeapons;
+    public int selectedWeapon = 0;
+    public static WeaponManager instance;
     private void Awake()
     {
         energy = GetComponent<Energy>();
+        instance = this;
+    }
+    private void Start()
+    {
+        foreach (GameObject startingWeapon in startingWeapons)
+        {
+            TakeWeapon(startingWeapon);
+        }
     }
     public void Shoot()
     {
@@ -26,16 +35,15 @@ public class WeaponManager : MonoBehaviour
         if (selectedWeapon > weapons.Count - 1) selectedWeapon = 0;
         else if (selectedWeapon < 0) selectedWeapon = weapons.Count - 1;
         Debug.Log(selectedWeapon);
-        // GORSELLESTIRME & INPUT CONTROL
-        foreach (GameObject item in weaponMeshs)
+        // GORSELLESTIRME
+        foreach (Weapons item in weapons)
         {
-            item.SetActive(false);
+            item.weaponMesh.SetActive(false);
         }
-        weaponMeshs[selectedWeapon].SetActive(true);
+        weapons[selectedWeapon].weaponMesh.SetActive(true);
     }
-
-    internal void ChangeWeapon(float v)
+    public void TakeWeapon(GameObject weapon)
     {
-        throw new NotImplementedException();
+        weapons.Add(Instantiate(weapon, weaponHolder).GetComponent<Weapons>());
     }
 }

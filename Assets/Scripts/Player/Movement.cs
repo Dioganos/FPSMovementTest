@@ -1,16 +1,30 @@
 using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 public class Movement : MonoBehaviour
 {
     public LayerMask groundCheck;
-    [SerializeField] float walkSpeed, runSpeed, jumpPower, dashSpeed, dashTime,slideSpeed,slideTime, smoothFactor, speed, gravity, velocityHorizontal;
-    bool doubleJump = false, dash = true, isSliding = false;
-    CharacterController charactercontroller;
+    public float walkSpeed; 
+    public float runSpeed; 
+    public float jumpPower; 
+    public float dashSpeed; 
+    public float dashTime; 
+    public float slideSpeed; 
+    public float slideTime;
+    public float smoothFactor;
+    public float gravity;
+
     [HideInInspector] public float vertical, horizontal;
+    float velocityHorizontal;
+    float speed;
+
+    bool doubleJump = false;
+    bool dash = true;
+    bool isSliding = false;
+    
     Vector3 velocity = Vector3.zero;
+
+    CharacterController charactercontroller;
     Energy energy;
 
     private void OnDrawGizmos()
@@ -25,6 +39,7 @@ public class Movement : MonoBehaviour
     {
         charactercontroller = GetComponent<CharacterController>();
         energy = GetComponent<Energy>();
+        speed = walkSpeed;
     }
     private void FixedUpdate()
     {

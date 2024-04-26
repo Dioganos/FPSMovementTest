@@ -34,7 +34,6 @@ public class WeaponManager : MonoBehaviour
         selectedWeapon += value;
         if (selectedWeapon > weapons.Count - 1) selectedWeapon = 0;
         else if (selectedWeapon < 0) selectedWeapon = weapons.Count - 1;
-        Debug.Log(selectedWeapon);
         // GORSELLESTIRME
         foreach (Weapons item in weapons)
         {

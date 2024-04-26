@@ -5,10 +5,6 @@ public class Revolver : Weapons
     public GameObject projectile;
     ObjectPooling objectPooler = new ObjectPooling();
 
-    private void OnEnable()
-    {
-        weaponMesh = gameObject;
-    }
     public override void Shoot(Transform transform)
     {
         GameObject a = objectPooler.PoolRequest(projectile);

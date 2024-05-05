@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using static UnityEngine.Rendering.DebugUI;
 
 public class WeaponManager : MonoBehaviour
 {
@@ -20,6 +21,7 @@ public class WeaponManager : MonoBehaviour
         {
             TakeWeapon(startingWeapon);
         }
+        ChangeWeapon(selectedWeapon);
     }
     public void Shoot()
     {
@@ -34,7 +36,6 @@ public class WeaponManager : MonoBehaviour
         selectedWeapon += value;
         if (selectedWeapon > weapons.Count - 1) selectedWeapon = 0;
         else if (selectedWeapon < 0) selectedWeapon = weapons.Count - 1;
-        // GORSELLESTIRME
         foreach (Weapons item in weapons)
         {
             item.weaponMesh.SetActive(false);

@@ -102,7 +102,7 @@ MonoBehaviour:
   weaponMesh: {fileID: 0}
   projectile: {fileID: 1367268364469015405, guid: b743ff9d5daff2544b4310223c0d8496,
     type: 3}
-  effect: {fileID: 7305942305783603673, guid: 8269a244012be9a4e92a28f77f8b926e, type: 3}
+  effect: {fileID: 7305942305783603673, guid: d7dbc3fc3e2313b49b940e13ab293892, type: 3}
   power: 50
 --- !u!95 &1420065966632837174
 Animator:

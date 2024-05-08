@@ -3,11 +3,11 @@ using UnityEngine.AI;
 
 public abstract class Enemies : MonoBehaviour
 {
-    public HealthAI healthAI;
+    public Health health;
     public NavMeshAgent agent;
     private void OnEnable()
     {
-        healthAI = GetComponent<HealthAI>();
+        health = GetComponent<Health>();
         agent = GetComponent<NavMeshAgent>();
     }
 

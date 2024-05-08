@@ -7,10 +7,10 @@ public class MagicStaff : Weapons
     ObjectPooling projectilePool, effectPool;
     Animator animator;
 
-    private void Awake()
+    private void Start()
     {
-        projectilePool = new ObjectPooling();
-        effectPool=new ObjectPooling();
+        projectilePool = gameObject.AddComponent<ObjectPooling>();
+        effectPool= gameObject.AddComponent<ObjectPooling>();
         animator = GetComponent<Animator>();
     }
     public override void Shoot(Transform transform)
